@@ -24,6 +24,9 @@ import com.google.android.material.bottomnavigation.BottomNavigationView;
 
 public class HomeActivity extends AppCompatActivity {
 
+
+    public static final String EXTRA_FRAGMENT_TO_SHOW = "fragment_to_show";
+
     // UI-Element für die untere Navigationsleiste
     BottomNavigationView bottomNavigationView;
 
@@ -44,6 +47,14 @@ public class HomeActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+
+
+        bottomNavigationView = findViewById(R.id.bottom_nav);
+        moveToFragment(new HomeFragment());
+        bottomNavigationView.setOnItemSelectedListener(this::onNavigationItemSelected);
+        int fragmentToShow = getIntent().getIntExtra(EXTRA_FRAGMENT_TO_SHOW, FRAGMENT_HOME); // Standard ist HomeFragment
+        showFragmentBasedOnIntent(fragmentToShow);
     }
 
     // Methode für den Wechsel zu einem Fragment.

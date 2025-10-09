@@ -7,4 +7,191 @@
     android:layout_height="match_parent"
     tools:context=".Activities.ProfilActivity">
 
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbar"
+        android:layout_width="0dp"
+        android:layout_height="?attr/actionBarSize"
+        android:background="?attr/colorPrimary" android:elevation="4dp"
+        android:theme="?attr/actionBarTheme" app:popupTheme="?attr/popupTheme"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <TextView
+            android:id="@+id/toolbar_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mein Profil"
+            android:textColor="@color/white" android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_gravity="center" /> </androidx.appcompat.widget.Toolbar>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:fillViewport="true"
+        app:layout_constraintTop_toBottomOf="@id/toolbar"
+        app:layout_constraintBottom_toTopOf="@id/btn_change_profile"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:id="@+id/details_container"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Pseudo"
+                android:textColor="@color/dark_gray_text"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+            <EditText
+                android:id="@+id/et_pseudo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="MaxMus"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:inputType="textPersonName" />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Vorname"
+                android:textColor="@color/dark_gray_text"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+            <EditText
+                android:id="@+id/et_vorname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Max"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:inputType="textPersonName" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Nachname"
+                android:textColor="@color/dark_gray_text"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+            <EditText
+                android:id="@+id/et_nachname"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Musterman"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:inputType="textPersonName" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Studiengang"
+                android:textColor="@color/dark_gray_text"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+            <EditText
+                android:id="@+id/et_studiengang"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Informatik"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:inputType="textCapWords" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Semester"
+                android:textColor="@color/dark_gray_text"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+            <EditText
+                android:id="@+id/et_semester"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="2"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:inputType="number" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="CAMPUS"
+                android:textColor="@color/dark_gray_text"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginBottom="4dp" />
+            <EditText
+                android:id="@+id/et_campus"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Gelsenkirchen"
+                android:text=""
+                android:textColor="@color/black"
+                android:textSize="18sp"
+                android:padding="12dp"
+                android:layout_marginBottom="16dp"
+                android:inputType="textCapWords" />
+
+        </LinearLayout>
+    </ScrollView>
+
+    <Button
+        android:id="@+id/btn_change_profile"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="Profil Ändern"
+        android:textColor="@color/white"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:backgroundTint="@color/my_primary"
+        android:paddingVertical="16dp"
+        android:layout_marginHorizontal="24dp"
+        android:layout_marginBottom="16dp"
+        app:cornerRadius="8dp"
+        app:layout_constraintBottom_toTopOf="@id/bottom_nav"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_nav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/white"
+        app:menu="@menu/bottom_menu_home"
+        app:itemIconTint="@color/black"
+        app:labelVisibilityMode="unlabeled"
+        android:layout_alignParentBottom = "true"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
 </androidx.constraintlayout.widget.ConstraintLayout>

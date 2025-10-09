@@ -1,6 +1,6 @@
 package com.example.treffuns.model;
 
-public class  Usermodel {
+public class UserModel {
     private String vorname;
     private String nachname;
 
@@ -60,10 +60,10 @@ public class  Usermodel {
         Campus = campus;
     }
 
-    public Usermodel() {
+    public UserModel() {
     }
 
-    public Usermodel(String pseudo, String vorname, String nachname, String studiengang, int semester, String campus) {
+    public UserModel(String pseudo, String vorname, String nachname, String studiengang, int semester, String campus) {
         this.pseudo = pseudo;
         this.vorname = vorname;
         this.nachname = nachname;

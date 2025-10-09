@@ -16,7 +16,7 @@ import androidx.core.view.WindowInsetsCompat;
 
 import com.example.treffuns.utils.FirebaseUtil;
 import com.example.treffuns.R;
-import com.example.treffuns.model.Usermodel;
+import com.example.treffuns.model.UserModel;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.google.android.material.textfield.TextInputEditText;
@@ -107,7 +107,7 @@ public class RegistrierenActivity extends AppCompatActivity {
                     Toast.makeText(this, "Anmeldung erfolgreich. Loggen Sie sich ein.", Toast.LENGTH_SHORT).show();
 
                     // Erstellt ein Usermodel-Objekt und speichert die Benutzerdetails in der Datenbank.
-                    Usermodel userModel = new Usermodel(gueltigeEmail, "","","",-1,"");
+                    UserModel userModel = new UserModel(gueltigeEmail, "","","",-1,"");
                     FirebaseUtil.currentUserDetails().set(userModel).addOnCompleteListener(new OnCompleteListener<Void>() {
                         @Override
                         public void onComplete(@NonNull Task<Void> task) {

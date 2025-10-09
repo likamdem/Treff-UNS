@@ -14,12 +14,12 @@ public class AndroidUtil {
         intent.putExtra("kategori", model.getKategorie());
     }
 
-    public static TreffenModel getMeetingModelFromIntent(Intent intent){
+    public static TreffenModel getTreffenModelFromIntent(Intent intent){
         TreffenModel treffenModel = new TreffenModel();
         treffenModel.setTreffenName(intent.getStringExtra("treffenName"));
         treffenModel.setUserId(intent.getStringExtra("userId"));
         treffenModel.setTreffenType(intent.getStringExtra("type"));
-        treffenModel.setLocation(intent.getStringExtra("location"));
+        treffenModel.setLocation(intent.getStringExtra("lokalisierung"));
         treffenModel.setKategorie(intent.getStringExtra("kategori"));
         return treffenModel;
     }

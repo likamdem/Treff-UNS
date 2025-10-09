@@ -59,7 +59,7 @@ public class SucheTreffenRecyclerAdapter extends FirestoreRecyclerAdapter<Treffe
         TextView meetingname;
         public UserModelViewHolder(@NonNull View itemView){
             super(itemView);
-            meetingname = itemView.findViewById(R.id.meeting_name);
+            meetingname = itemView.findViewById(R.id.treffen_name);
         }
     }
 }

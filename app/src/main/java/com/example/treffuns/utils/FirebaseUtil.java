@@ -29,7 +29,7 @@ public class FirebaseUtil {
         return FirebaseFirestore.getInstance().collection("chatrooms").document(chatRoomId);
     }
 
-    public static CollectionReference getChatRoomTreffenReference(String chatRoomId){
+    public static CollectionReference getChatRoomMessageReference(String chatRoomId){
         return getChatRoomReference(chatRoomId).collection("chats");
     }
 

@@ -19,7 +19,7 @@ import android.widget.TextView;
 import com.example.treffuns.Activities.NeuTreffenActivity;
 import com.example.treffuns.Activities.ProfilActivity;
 import com.example.treffuns.R;
-import com.example.treffuns.model.Usermodel;
+import com.example.treffuns.model.UserModel;
 import com.example.treffuns.utils.FirebaseUtil;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
@@ -42,7 +42,7 @@ public class ProfilFragment extends Fragment {
 
     Uri selecctedImageUri;
 
-    Usermodel userModel;
+    UserModel userModel;
 
     // TODO: Rename parameter arguments, choose names that match
     // the fragment initialization parameters, e.g. ARG_ITEM_NUMBER
@@ -124,7 +124,7 @@ public class ProfilFragment extends Fragment {
             @Override
             public void onComplete(@NonNull Task<DocumentSnapshot> task) {
                 if (task.isSuccessful()){
-                    userModel = task.getResult().toObject(Usermodel.class);
+                    userModel = task.getResult().toObject(UserModel.class);
                     if (userModel != null){
                         pseudo.setText(userModel.getPseudo());
                     }
